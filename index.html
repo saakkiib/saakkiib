@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sadman Sakib | CSE Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Matrix Background + Code Stream -->
+  <canvas id="matrix"></canvas>
+  <div id="code-stream"></div>
+
+  <!-- Entry Overlay -->
+  <div id="entry-overlay">
+    <div class="entry-card glass">
+      <div class="entry-logo">
+        <img src="assets/profile_placeholder.jpg" alt="Sadman" />
+        <h1><span class="accent">Sadman</span> Sakib</h1>
+      </div>
+      <p class="tag">CSE  • Web & Code</p>
+      <button id="enterBtn" class="btn primary">ENTER</button>
+      <p class="hint">Click to jack in ⚡</p>
+      <div class="scanline"></div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="glass nav">
+    <div class="brand">
+      <img src="assets/profile_placeholder.jpg" class="avatar" alt="Sadman" />
+      <h2 class="brand-name"><span class="accent">Sadman</span> Sakib</h2>
+    </div>
+    <div class="links">
+      <a href="#hero">Home</a>
+      <a href="#watch">Clock</a>
+      <a href="#projects">Projects</a>
+      <a href="#files">Files</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button id="modeToggle" class="btn icon" title="Toggle theme">🌙</button>
+  </nav>
+
+  <!-- Main -->
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="section glass center reveal">
+      <h1 class="title typing">Welcome to my world of code</h1>
+      <p class="subtitle">I build, break, and learn — every day.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See Projects</a>
+        <button class="btn ghost" id="showFight">🥷 Secret Fight</button>
+      </div>
+    </section>
+
+    <!-- Matrix Clock -->
+    <section id="watch" class="section glass center reveal">
+      <div id="clockWrap">
+        <div id="matrixClock" aria-label="Current time"></div>
+        <div id="matrixDate" aria-label="Today's date"></div>
+      </div>
+    </section>
+
+    <!-- Fight Animation Stage -->
+    <section id="fight" class="section glass center reveal hidden">
+      <h2 class="section-title">Cartoon Fight Arena</h2>
+      <div class="arena">
+        <div class="ninja left">🥷</div>
+        <div class="pow">💥</div>
+        <div class="ninja right">🥷</div>
+      </div>
+      <button id="hideFight" class="btn ghost">Hide Fight</button>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section glass center reveal">
+      <h2 class="section-title">Projects</h2>
+      <div class="cards">
+        <a class="card hover-tilt" href="#" target="_blank">
+          <h3>Project 1</h3>
+          <p>Web app demo with cool UI.</p>
+          <span class="chip">Demo</span>
+        </a>
+        <a class="card hover-tilt" href="#" target="_blank">
+          <h3>Project 2</h3>
+          <p>Mobile app concept & interactions.</p>
+          <span class="chip">Code</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Files -->
+    <section id="files" class="section glass center reveal">
+      <h2 class="section-title">My Files</h2>
+      <ul class="file-list">
+        <li><a href="files/sample.pdf" download class="file-link">Download Sample PDF</a></li>
+        <li><a href="files/project.zip" download class="file-link">Download Project ZIP</a></li>
+      </ul>
+      <p class="tip">Upload your files into the <code>files/</code> folder in your repo. They’ll be downloadable from here.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section glass center reveal">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <a href="mailto:s.sakib01316448433@gmail.com" class="contact-link">📧 s.sakib01316448433@gmail.com</a>
+        <a href="tel:01316448433" class="contact-link">📱 01316448433</a>
+        <a href="https://github.com/saakkiib" class="contact-link" target="_blank">🐱 GitHub</a>
+        <a href="https://www.facebook.com/ssaakiibb" class="contact-link" target="_blank">📘 Facebook</a>
+        <a href="https://www.instagram.com/___ssakib___/" class="contact-link" target="_blank">📸 Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer glass">
+    <p>© 2025 Sadman Sakib • Built with ❤️ & GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>
